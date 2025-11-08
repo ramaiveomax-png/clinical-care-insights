@@ -3,7 +3,7 @@ import { Toaster } from "@/components/ui/toaster"
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'BioTutor.AI',
+  title: 'CCInsights.Lab',
   description: 'An AI-powered tutor for Class 10 Biology experiments.',
 };
 
