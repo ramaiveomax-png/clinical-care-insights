@@ -14,9 +14,9 @@ export interface Experiment {
   summary: string;
   sections: {
     aim: string;
-    materials: string[];
-    procedure: string[];
-    observation: string[];
+    materials: string | string[]; // Can be a single string from the API
+    procedure: string | string[]; // Can be a single string from the API
+    observation: string | string[]; // Can be a single string from the API
     conclusion: string;
   };
   quiz: MCQ[];

@@ -1,8 +1,9 @@
 "use client";
 
+import { useState, useEffect } from 'react';
 import { useLocalStorage } from '@/hooks/use-local-storage';
-import { type Progress } from '@/lib/types';
-import { experiments } from '@/lib/data';
+import { type Experiment, type Progress } from '@/lib/types';
+import { getExperiments } from '@/lib/data';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import {
@@ -17,6 +18,7 @@ import {
   AlertDialogTrigger,
 } from "@/components/ui/alert-dialog"
 import { BarChart, CheckCircle, Trash2 } from 'lucide-react';
+import { Skeleton } from './ui/skeleton';
 
 const initialProgress: Progress = {
   completed: {},
@@ -26,6 +28,18 @@ const initialProgress: Progress = {
 
 export default function ProgressSummary() {
   const [progress, setProgress] = useLocalStorage<Progress>('ccilab.v1.progress', initialProgress);
+  const [experiments, setExperiments] = useState<Experiment[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
+
+  useEffect(() => {
+    const loadExperiments = async () => {
+      setIsLoading(true);
+      const fetchedExperiments = await getExperiments();
+      setExperiments(fetchedExperiments);
+      setIsLoading(false);
+    };
+    loadExperiments();
+  }, []);
 
   const completedCount = Object.values(progress.completed).filter(Boolean).length;
   const totalExperiments = experiments.length;
@@ -34,6 +48,19 @@ export default function ProgressSummary() {
   const handleResetProgress = () => {
     setProgress(initialProgress);
   };
+
+  if (isLoading) {
+    return (
+       <div className="space-y-6">
+        <div className="text-center">
+            <Skeleton className="h-8 w-1/2 mx-auto" />
+            <Skeleton className="h-4 w-3/4 mx-auto mt-2" />
+        </div>
+        <Skeleton className="h-36 w-full" />
+        <Skeleton className="h-52 w-full" />
+      </div>
+    )
+  }
 
   return (
     <div className="space-y-6 animate-in fade-in duration-500">

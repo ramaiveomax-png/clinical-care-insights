@@ -13,18 +13,34 @@ type Props = {
   onAskQuestion: (experiment: Experiment, prefilledMessage: string) => void;
 };
 
-const Section = ({ title, content }: { title: string; content: string | string[] }) => (
-  <div className="mb-6">
-    <h3 className="text-xl font-semibold mb-2 font-headline text-primary">{title}</h3>
-    {Array.isArray(content) ? (
-      <ul className="list-decimal pl-5 space-y-2">
-        {content.map((item, index) => <li key={index} className="text-foreground/90">{item}</li>)}
-      </ul>
-    ) : (
-      <p className="text-foreground/90">{content}</p>
-    )}
-  </div>
-);
+const Section = ({ title, content }: { title: string; content: string | string[] }) => {
+    // Helper to render content that might be a string or an array of strings
+    const renderContent = () => {
+        if (Array.isArray(content)) {
+            return (
+                <ul className="list-decimal pl-5 space-y-2">
+                    {content.map((item, index) => <li key={index} className="text-foreground/90">{item}</li>)}
+                </ul>
+            );
+        }
+        // If it's a string, we might need to split it if it contains newlines representing list items
+        if (typeof content === 'string' && content.includes('\n')) {
+             return (
+                <ul className="list-decimal pl-5 space-y-2">
+                    {content.split('\n').map((item, index) => item.trim() && <li key={index} className="text-foreground/90">{item.trim()}</li>)}
+                </ul>
+            );
+        }
+        return <p className="text-foreground/90">{content}</p>;
+    }
+
+    return (
+        <div className="mb-6">
+            <h3 className="text-xl font-semibold mb-2 font-headline text-primary">{title}</h3>
+            {renderContent()}
+        </div>
+    );
+};
 
 export default function ExperimentDetail({ experiment, onBack, onStartQuiz, onAskQuestion }: Props) {
   const { toast } = useToast();
