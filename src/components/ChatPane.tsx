@@ -115,7 +115,7 @@ export default function ChatPane({ context, onClearContext }: ChatPaneProps) {
                 )}
               >
                 {message.role === 'model' ? (
-                  <ReactMarkdown remarkPlugins={[remarkGfm]}>{message.content}</ReactMarkdown>
+                  <ReactMarkdown remarkPlugins={[remarkGfm]} className="whitespace-pre-wrap">{message.content}</ReactMarkdown>
                 ) : (
                   <p className="text-sm whitespace-pre-wrap">{message.content}</p>
                 )}
