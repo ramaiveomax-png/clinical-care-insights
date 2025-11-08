@@ -1,0 +1,225 @@
+
+[
+  {
+    "id": "bio10-photosynthesis-starch-test",
+    "class": 10,
+    "subject": "Biology",
+    "title": "Photosynthesis — Iodine test for starch in leaves",
+    "summary": "Demonstrate that leaves synthesize starch via photosynthesis.",
+    "sections": {
+      "aim": "To show the presence of starch in a leaf exposed to light.",
+      "materials": ["Leaf", "beaker", "ethanol", "hot water bath", "iodine solution", "forceps"],
+      "procedure": [
+        "Boil the leaf in water (soften & kill).",
+        "Boil in ethanol (in hot water bath) to decolorize.",
+        "Rinse in warm water to soften.",
+        "Add iodine drops to the leaf on a tile.",
+        "Observe color change."
+      ],
+      "observation": ["Blue-black color appears in starch-containing regions."],
+      "conclusion": "Starch formation indicates photosynthesis in illuminated areas."
+    },
+    "quiz": [
+      {
+        "id": "q1",
+        "question": "Purpose of boiling leaf in ethanol first?",
+        "options": ["Remove chlorophyll", "Fix proteins", "Add iodine", "Kill microbes"],
+        "correctIndex": 0,
+        "explanation": "Ethanol extracts chlorophyll to make starch test visible."
+      },
+      {
+        "id": "q2",
+        "question": "Why use water bath for ethanol?",
+        "options": ["Ethanol needs dilution", "Ethanol is flammable", "Faster boiling", "Leaf won’t soften"],
+        "correctIndex": 1,
+        "explanation": "Indirect heating prevents ignition."
+      },
+      {
+        "id": "q3",
+        "question": "Iodine positive color:",
+        "options": ["Red", "Yellow", "Blue-black", "Colorless"],
+        "correctIndex": 2,
+        "explanation": "Iodine complexes with starch to give blue-black color."
+      },
+      {
+        "id": "q4",
+        "question": "If leaf kept in dark shows no blue-black, inference?",
+        "options": ["No chlorophyll", "No starch formed", "Excess iodine", "Too much ethanol"],
+        "correctIndex": 1,
+        "explanation": "Darkness prevents photosynthesis → no starch."
+      },
+      {
+        "id": "q5",
+        "question": "Why rinse after ethanol step?",
+        "options": ["Cool the leaf", "Remove iodine", "Add starch", "Remove sugars"],
+        "correctIndex": 0,
+        "explanation": "Softens/rehydrates leaf and cools before iodine."
+      }
+    ]
+  },
+  {
+    "id": "bio10-transpiration-cobalt",
+    "class": 10,
+    "subject": "Biology",
+    "title": "Transpiration — Cobalt chloride paper / leaf bag method",
+    "summary": "Show leaf water loss via transpiration.",
+    "sections": {
+      "aim": "To demonstrate transpiration from leaf surfaces.",
+      "materials": ["Fresh leaf on plant", "cobalt chloride paper (blue)", "clip/tape", "a clear plastic bag"],
+      "procedure": [
+        "Place dry blue cobalt chloride paper on underside of leaf; fix lightly.",
+        "Wait and observe color change.",
+        "Compare with a control (paper not touching leaf)."
+      ],
+      "observation": ["Paper turns pink due to moisture from transpiration."],
+      "conclusion": "Leaves lose water vapor via stomata."
+    },
+    "quiz": [
+      {
+        "id": "q1",
+        "question": "Cobalt chloride paper turns from blue to:",
+        "options": ["Green", "Pink", "Black", "Red"],
+        "correctIndex": 1,
+        "explanation": "Moisture causes pink color."
+      },
+      {
+        "id": "q2",
+        "question": "Major leaf sites of transpiration:",
+        "options": ["Cuticle", "Stomata", "Veins", "Midrib"],
+        "correctIndex": 1,
+        "explanation": "Most transpiration via stomatal pores."
+      },
+      {
+        "id": "q3",
+        "question": "Control use:",
+        "options": ["A wet paper", "Paper away from leaf", "Heavier paper", "Double paper"],
+        "correctIndex": 1,
+        "explanation": "Ensures color change is due to leaf moisture."
+      },
+      {
+        "id": "q4",
+        "question": "Environmental factor increasing transpiration:",
+        "options": ["High humidity", "Low temperature", "Wind", "Darkness"],
+        "correctIndex": 2,
+        "explanation": "Wind removes boundary layer, increasing loss."
+      },
+      {
+        "id": "q5",
+        "question": "Leaf side with more stomata:",
+        "options": ["Upper", "Lower", "Both equal", "Stem"],
+        "correctIndex": 1,
+        "explanation": "Many plants have more stomata abaxially."
+      }
+    ]
+  },
+  {
+    "id": "bio10-osmosis-potato",
+    "class": 10,
+    "subject": "Biology",
+    "title": "Osmosis — Potato strips in solutions",
+    "summary": "Observe osmosis using potato strips in hypotonic/hypertonic solutions.",
+    "sections": {
+      "aim": "To study osmosis across a semi-permeable membrane.",
+      "materials": ["Potato strips", "distilled water", "concentrated salt/sugar solution", "beakers"],
+      "procedure": [
+        "Prepare equal potato strips.",
+        "Place one in distilled water, one in concentrated solution.",
+        "After 30–60 min, compare firmness/length/mass."
+      ],
+      "observation": ["Strip in water becomes firm/turgid; in concentrated solution becomes flaccid/soft."],
+      "conclusion": "Water moves from dilute to concentrated across membrane."
+    },
+    "quiz": [
+      {
+        "id": "q1",
+        "question": "Osmosis is movement of water from:",
+        "options": ["High solute to low solute", "Low to high pressure", "Low water potential to high", "High water potential to low"],
+        "correctIndex": 3,
+        "explanation": "Water moves from a region of higher water potential (dilute solution) to a region of lower water potential (concentrated solution)."
+      },
+      {
+        "id": "q2",
+        "question": "Potato in distilled water becomes:",
+        "options": ["Flaccid", "Turgid", "Plasmolysed", "Shrunken"],
+        "correctIndex": 1,
+        "explanation": "Water enters cells via osmosis, causing them to become firm and turgid."
+      },
+      {
+        "id": "q3",
+        "question": "Membrane property required for osmosis:",
+        "options": ["Impermeable", "Semi-permeable", "Fully permeable", "Metallic"],
+        "correctIndex": 1,
+        "explanation": "A semi-permeable (or selectively permeable) membrane is required to allow water to pass but not solute molecules."
+      },
+      {
+        "id": "q4",
+        "question": "Plasmolysis is due to:",
+        "options": ["Water gain", "Water loss", "Starch gain", "CO₂ loss"],
+        "correctIndex": 1,
+        "explanation": "Plasmolysis is the process where the cell membrane pulls away from the cell wall due to water loss in a hypertonic solution."
+      },
+      {
+        "id": "q5",
+        "question": "A key control variable in this experiment is:",
+        "options": ["Initial strip size", "Beaker color", "Day of week", "Stirring rod type"],
+        "correctIndex": 0,
+        "explanation": "Keeping the initial strip dimensions equal ensures a fair comparison between the different solutions."
+      }
+    ]
+  },
+  {
+    "id": "bio10-respiration-seeds",
+    "class": 10,
+    "subject": "Biology",
+    "title": "Respiration — CO₂ from germinating seeds",
+    "summary": "Demonstrate CO₂ release during respiration.",
+    "sections": {
+      "aim": "To show germinating seeds respire and release carbon dioxide.",
+      "materials": ["Germinating seeds", "KOH/NaOH pellets or limewater", "flasks", "corks", "delivery tube"],
+      "procedure": [
+        "Place germinating seeds in flask A; dry seeds in flask B (control).",
+        "Connect each flask to a test tube containing limewater via a delivery tube.",
+        "Observe the limewater over time."
+      ],
+      "observation": ["The limewater connected to the germinating seeds (Flask A) turns milky faster than the control."],
+      "conclusion": "Germinating seeds respire actively and release CO₂."
+    },
+    "quiz": [
+      {
+        "id": "q1",
+        "question": "Limewater turns milky due to the formation of:",
+        "options": ["Calcium carbonate (CaCO₃)", "Calcium sulfate (CaSO₄)", "Calcium chloride (CaCl₂)", "Calcium hydroxide (Ca(OH)₂ dissolve)"],
+        "correctIndex": 0,
+        "explanation": "Carbon dioxide (CO₂) reacts with limewater (calcium hydroxide) to form a white precipitate of calcium carbonate."
+      },
+      {
+        "id": "q2",
+        "question": "Why use germinating seeds?",
+        "options": ["They have an inactive metabolism", "They have a high rate of respiration", "They contain no moisture", "They are actively photosynthesizing"],
+        "correctIndex": 1,
+        "explanation": "Germinating seeds have a very high metabolic rate and respire actively to produce energy for growth."
+      },
+      {
+        "id": "q3",
+        "question": "What is the purpose of the control flask with dry seeds?",
+        "options": ["To provide more CO₂", "To show that non-respiring seeds don't produce CO₂", "To remove oxygen from the experiment", "To act as a weight"],
+        "correctIndex": 1,
+        "explanation": "The control with dormant/dry seeds shows that the CO₂ produced is due to the process of active respiration, not just the presence of seeds."
+      },
+      {
+        "id": "q4",
+        "question": "In an alternative setup, which chemical is used to absorb CO₂?",
+        "options": ["Potassium hydroxide (KOH)", "Sodium chloride (NaCl)", "Hydrochloric acid (HCl)", "Ethanol"],
+        "correctIndex": 0,
+        "explanation": "Potassium hydroxide (KOH) is a strong base that readily absorbs carbon dioxide."
+      },
+      {
+        "id": "q5",
+        "question": "Which gas is necessary for aerobic respiration?",
+        "options": ["Nitrogen", "Oxygen", "Carbon dioxide", "Methane"],
+        "correctIndex": 1,
+        "explanation": "Aerobic respiration requires oxygen as the final electron acceptor to produce ATP."
+      }
+    ]
+  }
+]
