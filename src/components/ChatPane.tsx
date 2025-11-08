@@ -12,6 +12,8 @@ import { cn } from '@/lib/utils';
 import { answerQuestion } from '@/ai/flows/chat-based-question-answering';
 import { safetyGuardrail } from '@/ai/flows/safety-guardrail-for-chat';
 import { useToast } from "@/hooks/use-toast";
+import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 
 type ChatPaneProps = {
   context: {
@@ -108,11 +110,15 @@ export default function ChatPane({ context, onClearContext }: ChatPaneProps) {
               )}
               <div
                 className={cn(
-                  "max-w-xs md:max-w-md rounded-lg p-3",
+                  "max-w-xs md:max-w-md rounded-lg p-3 prose prose-sm",
                   message.role === 'user' ? 'bg-primary text-primary-foreground rounded-br-none' : 'bg-secondary rounded-bl-none'
                 )}
               >
-                <p className="text-sm whitespace-pre-wrap">{message.content}</p>
+                {message.role === 'model' ? (
+                  <ReactMarkdown remarkPlugins={[remarkGfm]}>{message.content}</ReactMarkdown>
+                ) : (
+                  <p className="text-sm whitespace-pre-wrap">{message.content}</p>
+                )}
               </div>
             </div>
           ))}
