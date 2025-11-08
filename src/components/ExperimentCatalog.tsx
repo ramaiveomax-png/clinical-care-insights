@@ -4,11 +4,13 @@ import { Button } from '@/components/ui/button';
 import { ArrowRight, Microscope } from 'lucide-react';
 
 type Props = {
-  experiments: Experiment[];
+  experiments: Array<{output: Experiment[]}>;
   onSelectExperiment: (experiment: Experiment) => void;
 };
 
 export default function ExperimentCatalog({ experiments, onSelectExperiment }: Props) {
+  console.log(experiments)
+  
   return (
     <div className="space-y-6 animate-in fade-in duration-500">
       <div className="text-center">
@@ -16,7 +18,7 @@ export default function ExperimentCatalog({ experiments, onSelectExperiment }: P
         <p className="text-muted-foreground mt-2">Select an experiment to begin your learning journey.</p>
       </div>
       <div className="grid grid-cols-1 gap-4">
-        {experiments.map((exp) => (
+        {experiments[0].output.map((exp) => (
           <Card key={exp.id} className="hover:shadow-md transition-shadow duration-300">
             <div className="p-6 flex justify-between items-start">
               <div>
