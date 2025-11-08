@@ -110,12 +110,14 @@ export default function ChatPane({ context, onClearContext }: ChatPaneProps) {
               )}
               <div
                 className={cn(
-                  "max-w-xs md:max-w-md rounded-lg p-3 prose prose-sm",
+                  "max-w-xs md:max-w-md rounded-lg p-3",
                   message.role === 'user' ? 'bg-primary text-primary-foreground rounded-br-none' : 'bg-secondary rounded-bl-none'
                 )}
               >
                 {message.role === 'model' ? (
-                  <ReactMarkdown remarkPlugins={[remarkGfm]} className="whitespace-pre-wrap">{message.content}</ReactMarkdown>
+                  <div className="prose prose-sm whitespace-pre-wrap">
+                    <ReactMarkdown remarkPlugins={[remarkGfm]}>{message.content}</ReactMarkdown>
+                  </div>
                 ) : (
                   <p className="text-sm whitespace-pre-wrap">{message.content}</p>
                 )}
