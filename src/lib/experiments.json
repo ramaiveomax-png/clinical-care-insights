@@ -1,0 +1,239 @@
+[
+  {
+    "id": "exp1",
+    "class": 10,
+    "subject": "Biology",
+    "title": "To show that chlorophyll is necessary for photosynthesis",
+    "summary": "This experiment demonstrates the role of chlorophyll in the process of photosynthesis by comparing a variegated leaf's green and non-green parts.",
+    "sections": {
+      "aim": "To demonstrate that chlorophyll is essential for the process of photosynthesis.",
+      "materials": [
+        "A potted plant with variegated leaves (e.g., Coleus or money plant)",
+        "Beaker",
+        "Test tube",
+        "Water bath",
+        "Alcohol (70% ethanol)",
+        "Iodine solution",
+        "Forceps",
+        "Dropper",
+        "White tile"
+      ],
+      "procedure": [
+        "Keep the variegated leaf plant in a dark room for 2-3 days to destarch the leaves.",
+        "Expose the plant to sunlight for about 6 hours.",
+        "Pluck a variegated leaf from the plant.",
+        "Trace the outline of the leaf and its green and non-green areas on a piece of paper.",
+        "Boil the leaf in water for a few minutes to kill the cells.",
+        "Transfer the leaf to a test tube containing alcohol and boil it in a water bath to decolorize it.",
+        "Wash the leaf with water and place it on a white tile.",
+        "Add a few drops of iodine solution over the leaf."
+      ],
+      "observation": "You will observe that the green parts of the leaf turn blue-black, while the non-green parts turn brown (the color of iodine solution).",
+      "conclusion": "The blue-black color indicates the presence of starch. Since only the green parts (containing chlorophyll) turned blue-black, it proves that chlorophyll is necessary for photosynthesis to produce starch."
+    },
+    "quiz": [
+      {
+        "id": "q1-1",
+        "question": "What is the purpose of keeping the plant in a dark room before the experiment?",
+        "options": [
+          "To increase chlorophyll",
+          "To remove starch from the leaves (destarch)",
+          "To make the leaves soft",
+          "To water the plant"
+        ],
+        "correctIndex": 1,
+        "explanation": "Keeping the plant in the dark ensures that any pre-existing starch is used up, so any starch detected at the end of the experiment is newly formed during the experiment."
+      },
+      {
+        "id": "q1-2",
+        "question": "Why is the leaf boiled in alcohol?",
+        "options": [
+          "To remove the cell wall",
+          "To make it soft",
+          "To remove chlorophyll",
+          "To add starch"
+        ],
+        "correctIndex": 2,
+        "explanation": "Alcohol is a solvent that dissolves chlorophyll, which is essential to see the color change from the iodine test clearly."
+      },
+      {
+        "id": "q1-3",
+        "question": "Which part of the variegated leaf will test positive for starch?",
+        "options": [
+          "The yellow parts",
+          "The entire leaf",
+          "The green parts",
+          "The edges of the leaf"
+        ],
+        "correctIndex": 2,
+        "explanation": "The green parts contain chlorophyll, which is necessary for photosynthesis to produce starch. The iodine test detects the presence of this starch."
+      }
+    ]
+  },
+  {
+    "id": "exp2",
+    "class": 10,
+    "subject": "Biology",
+    "title": "To show that carbon dioxide is necessary for photosynthesis",
+    "summary": "This experiment, often called Moll's half-leaf experiment, shows that CO2 is required for a plant to perform photosynthesis.",
+    "sections": {
+      "aim": "To prove that carbon dioxide (CO2) is essential for photosynthesis.",
+      "materials": [
+        "A potted, destarched plant",
+        "A wide-mouthed glass bottle with a split cork",
+        "Potassium hydroxide (KOH) solution",
+        "Iodine solution",
+        "Alcohol",
+        "Water bath"
+      ],
+      "procedure": [
+        "Destarch a potted plant by keeping it in the dark for 48-72 hours.",
+        "Pour some potassium hydroxide (KOH) solution into a wide-mouthed bottle.",
+        "Insert half of a leaf from the destarched plant into the bottle through a split cork. The KOH will absorb the CO2 inside the bottle.",
+        "The other half of the leaf should be exposed to the air outside.",
+        "Place the entire setup in sunlight for a few hours.",
+        "Detach the leaf and perform a starch test using alcohol and iodine solution."
+      ],
+      "observation": "The half of the leaf that was inside the bottle (without CO2) does not turn blue-black with iodine. The half that was exposed to the air turns blue-black.",
+      "conclusion": "The part of the leaf that did not receive carbon dioxide could not perform photosynthesis and produce starch. This proves that CO2 is necessary for photosynthesis."
+    },
+    "quiz": [
+      {
+        "id": "q2-1",
+        "question": "What is the function of potassium hydroxide (KOH) in this experiment?",
+        "options": [
+          "To provide CO2",
+          "To absorb CO2",
+          "To provide oxygen",
+          "To absorb water"
+        ],
+        "correctIndex": 1,
+        "explanation": "Potassium hydroxide (KOH) is a chemical that absorbs carbon dioxide, creating a CO2-free environment inside the bottle."
+      },
+      {
+        "id": "q2-2",
+        "question": "Which part of the leaf acts as a control in this experiment?",
+        "options": [
+          "The part inside the bottle",
+          "The part outside the bottle",
+          "The petiole of the leaf",
+          "A different leaf on the same plant"
+        ],
+        "correctIndex": 1,
+        "explanation": "The part of the leaf outside the bottle is the control because it has access to all necessary conditions for photosynthesis, including CO2, allowing for a fair comparison."
+      }
+    ]
+  },
+  {
+    "id": "exp3",
+    "class": 10,
+    "subject": "Biology",
+    "title": "To show that oxygen is evolved during photosynthesis",
+    "summary": "This experiment uses an aquatic plant to visually demonstrate that oxygen gas is a byproduct of photosynthesis.",
+    "sections": {
+      "aim": "To demonstrate that oxygen is released during the process of photosynthesis.",
+      "materials": [
+        "Beaker filled with pond water",
+        "An aquatic plant like Hydrilla or Elodea",
+        "A glass funnel",
+        "A test tube",
+        "A glowing splinter"
+      ],
+      "procedure": [
+        "Place the Hydrilla plant in a beaker filled with pond water.",
+        "Cover the plant with an inverted glass funnel.",
+        "Invert a test tube filled with water over the stem of the funnel.",
+        "Ensure the setup is airtight and place it in bright sunlight.",
+        "After some time, observe gas bubbles rising from the plant and collecting in the test tube.",
+        "Once the test tube is filled with gas, carefully remove it and test the gas with a glowing splinter."
+      ],
+      "observation": "Gas bubbles are seen to evolve from the cut ends of the plant. The gas collected in the test tube rekindles a glowing splinter.",
+      "conclusion": "The gas that rekindles a glowing splinter is oxygen. This shows that oxygen is produced and released during photosynthesis."
+    },
+    "quiz": [
+      {
+        "id": "q3-1",
+        "question": "Why is an aquatic plant like Hydrilla used for this experiment?",
+        "options": [
+          "It does not need soil.",
+          "It's easy to see the gas bubbles evolving in water.",
+          "It grows faster than other plants.",
+          "It has bigger leaves."
+        ],
+        "correctIndex": 1,
+        "explanation": "Using an aquatic plant in water makes it easy to observe the bubbles of gas being released, which is the key observation of this experiment."
+      },
+      {
+        "id": "q3-2",
+        "question": "How do you test for the presence of oxygen gas?",
+        "options": [
+          "With litmus paper",
+          "With lime water",
+          "With a burning matchstick",
+          "With a glowing splinter"
+        ],
+        "correctIndex": 3,
+        "explanation": "Oxygen supports combustion. A splinter that is glowing (but not fully aflame) will relight when exposed to a high concentration of oxygen."
+      }
+    ]
+  },
+  {
+    "id": "exp4",
+    "class": 10,
+    "subject": "Biology",
+    "title": "To show that stomata are present on the lower surface of a leaf",
+    "summary": "This experiment involves preparing a temporary mount of a leaf peel to observe stomata under a microscope.",
+    "sections": {
+      "aim": "To prepare a temporary mount of a leaf peel to show the presence of stomata.",
+      "materials": [
+        "A fresh leaf (e.g., from a lily or any broad-leaf plant)",
+        "Microscope",
+        "Glass slide",
+        "Coverslip",
+        "Forceps and needle",
+        "Watch glass",
+        "Safranin stain",
+        "Glycerine",
+        "Water",
+        "Dropper"
+      ],
+      "procedure": [
+        "Take a fresh leaf and tear it obliquely to get a thin, transparent peel from the lower surface.",
+        "Using forceps, place the peel in a watch glass containing water.",
+        "Transfer the peel to another watch glass with safranin stain for about 30 seconds.",
+        "Move the stained peel back into water to wash off excess stain.",
+        "Place the peel on a clean glass slide with a drop of glycerine.",
+        "Gently lower a coverslip over the peel, avoiding air bubbles.",
+        "Observe the slide under the low power and then high power of a microscope."
+      ],
+      "observation": "You will see numerous small pores, called stomata, scattered among the epidermal cells. Each stoma is surrounded by two bean-shaped guard cells.",
+      "conclusion": "The observation of pores (stomata) in the leaf peel confirms their presence, primarily on the lower epidermis of the leaf."
+    },
+    "quiz": [
+      {
+        "id": "q4-1",
+        "question": "What is the function of glycerine in mounting the leaf peel?",
+        "options": [
+          "To stain the cells",
+          "To prevent the peel from drying out",
+          "To clean the slide",
+          "To magnify the image"
+        ],
+        "correctIndex": 1,
+        "explanation": "Glycerine is a hydrating agent that prevents the specimen from drying out quickly, allowing for a longer observation time under the microscope."
+      },
+      {
+        "id": "q4-2",
+        "question": "What is the main function of stomata?",
+        "options": [
+          "To absorb sunlight",
+          "To provide color to the leaf",
+          "Gas exchange and transpiration",
+          "To store food"
+        ],
+        "correctIndex": 2,
+        "explanation": "Stomata are crucial pores that allow for the exchange of gases like CO2 and O2, and also for the release of water vapor in a process called transpiration."
+      }
+    ]
+  }
+]
